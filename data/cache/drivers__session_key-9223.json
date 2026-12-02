@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-04T23:26:08.282Z",
+  "fetchedAt": "2026-12-02T00:02:13.472Z",
   "data": [
     {
       "meeting_key": 1215,
@@ -411,15 +411,15 @@
       "meeting_key": 1215,
       "session_key": 9223,
       "driver_number": 21,
-      "broadcast_name": "N DE VRIES",
-      "full_name": "Nyck DE VRIES",
-      "name_acronym": "DEV",
-      "team_name": "AlphaTauri",
-      "team_colour": "5E8FAA",
-      "first_name": "Nyck",
-      "last_name": "De Vries",
-      "headshot_url": "https://www.formula1.com/content/dam/fom-website/drivers/N/NYCDEV01_Nyck_De%20Vries/nycdev01.png.transform/1col/image.png",
-      "country_code": "NED"
+      "broadcast_name": "M ESTERSON",
+      "full_name": "Maxwell ESTERSON",
+      "name_acronym": "EST",
+      "team_name": null,
+      "team_colour": null,
+      "first_name": null,
+      "last_name": null,
+      "headshot_url": null,
+      "country_code": null
     },
     {
       "meeting_key": 1215,

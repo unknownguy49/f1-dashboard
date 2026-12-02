@@ -5,15 +5,15 @@
     2025,
     2026
   ],
-  "refreshedAt": "2026-11-30T17:12:35.110Z",
-  "filesUpdated": 8,
-  "successfulRequests": 377,
+  "refreshedAt": "2026-12-02T00:38:30.234Z",
+  "filesUpdated": 1,
+  "successfulRequests": 1185,
   "retries": 0,
   "requestFailures": 0,
   "failedRequests": [],
   "replayTelemetryCached": false,
   "known404sAdded": 0,
-  "known404sSkipped": 10,
+  "known404sSkipped": 34,
   "known404sTotal": 44,
   "refreshes": {
     "current": {
@@ -30,19 +30,19 @@
       "known404sSkipped": 10
     },
     "historical": {
-      "refreshedAt": "2026-11-10T11:25:00.801Z",
+      "refreshedAt": "2026-12-02T00:38:30.234Z",
       "seasons": [
         2023,
         2024,
         2025
       ],
-      "filesUpdated": 0,
+      "filesUpdated": 1,
       "successfulRequests": 1185,
       "retries": 0,
       "requestFailures": 0,
       "failedRequests": [],
-      "known404sAdded": 34,
-      "known404sSkipped": 0
+      "known404sAdded": 0,
+      "known404sSkipped": 34
     }
   }
 }
