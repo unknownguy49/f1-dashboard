@@ -344,7 +344,7 @@ const localCircuitImages = {
   "Saudi Arabia": "images/jeddah.avif",
   China: "images/china.avif",
   Japan: "images/japan.avif",
-  Bahrain: "images/bahrain.avif",
+  Bahrain: "images/sakhir.avif",
   Miami: "images/miami.avif",
   "Emilia-Romagna": "images/italy.avif",
   Monaco: "images/monaco.avif",
@@ -367,6 +367,8 @@ const localCircuitImages = {
   "Las Vegas": "images/las-vegas.avif",
   Qatar: "images/qatar.avif",
   "Abu Dhabi": "images/abu-dhabi.avif",
+  Portugal: "images/portugal.avif",
+  Turkey: "images/turkey.avif",
 };
 
 function openF1Url(path, params = {}) {
@@ -610,6 +612,10 @@ const circuitImageAliases = {
   "Las Vegas": "Las Vegas",
   Lusail: "Qatar",
   "Yas Marina": "Abu Dhabi",
+  "Algarve International Circuit": "Portugal",
+  "Sakhir": "Bahrain",
+  "Jeddah": "Saudi Arabia",
+  "Istanbul": "Turkey",
 };
 
 function normalizeCircuitName(value = "") {
@@ -652,7 +658,11 @@ function getLocalCircuitImage(
     const normalized = normalizeCircuitName(candidate);
     const direct = normalizedCircuitImageMap.get(normalized);
 
-    if (direct) return direct;
+    if (direct) {
+      return direct === "images/sakhir.avif" && selectedSeason === 2026
+        ? "images/bahrain.avif"
+        : direct;
+    }
 
     const alias = normalizedCircuitAliases.get(normalized);
 
@@ -661,7 +671,11 @@ function getLocalCircuitImage(
         normalizeCircuitName(alias),
       );
 
-      if (aliased) return aliased;
+      if (aliased) {
+        return aliased === "images/sakhir.avif" && selectedSeason === 2026
+          ? "images/bahrain.avif"
+          : aliased;
+      }
     }
   }
 
@@ -920,6 +934,10 @@ async function loadOpenF1Calendar(year = selectedSeason) {
         "Las Vegas": "Las Vegas",
         Lusail: "Qatar",
         "Yas Marina Circuit": "Abu Dhabi",
+        "Algarve International Circuit": "Portugal",
+        "Sakhir": "Bahrain",
+        "Jeddah": "Saudi Arabia",
+        "Istanbul": "Turkey",
       };
 
       const shortName =
