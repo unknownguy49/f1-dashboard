@@ -5,7 +5,7 @@
     2025,
     2026
   ],
-  "refreshedAt": "2026-12-25T12:31:56.395Z",
+  "refreshedAt": "2026-12-26T11:58:32.239Z",
   "filesUpdated": 0,
   "successfulRequests": 393,
   "retries": 0,
@@ -17,7 +17,7 @@
   "known404sTotal": 44,
   "refreshes": {
     "current": {
-      "refreshedAt": "2026-12-25T12:31:56.395Z",
+      "refreshedAt": "2026-12-26T11:58:32.239Z",
       "seasons": [
         2026
       ],
